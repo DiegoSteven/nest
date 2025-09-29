@@ -2,7 +2,6 @@ import { IsString, IsBoolean, IsOptional } from 'class-validator';
 
 // DTO (Data Transfer Object) para las tareas
 
-// Modelo de tarea (sin decoradores)
 export class Task {
   id: number;
   title: string;
